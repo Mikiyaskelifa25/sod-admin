@@ -1,0 +1,4 @@
+export const ADMIN_LOGIN_EMAIL = "mikiyas25kelifa@gmail.com";
+
+export const ADMIN_LOGIN_PASSWORD_HASH =
+  "scrypt:898f6d30851a0d6296ab3dc84caea8ac:73bed87200e454755c0e8eacf4ed1b96a07e5d5effe2207cc225ff4d741e773a182aaaceaa7ec019f2c1b160e53f0242b7b8313fec99c9bd51ccb9c904bd3849";
